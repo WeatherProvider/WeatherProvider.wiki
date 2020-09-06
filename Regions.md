@@ -54,4 +54,4 @@ Hawaii:
 
 If you were looking at a map of these hashes, you may notice that the boundaries overlap with other countries, such as Canada and Mexico. This is OK. Defining multiple agencies within the same boundary is acceptable.
 
-If there are multiple agencies within the same boundary, the agency defined with the most precision is chosen.
+If there are multiple agencies within the same boundary, the agency defined with the most precision is chosen. If the precision is the same, then the agency with the smallest boundary will be chosen.
