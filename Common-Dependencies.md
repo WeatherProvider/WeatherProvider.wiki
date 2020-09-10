@@ -1,0 +1,2 @@
+- For GeoJSON support, use [GEOSwift](https://github.com/GEOSwift/GEOSwift)
+- For Geohash support, use [GeohashKit](https://github.com/ualch9/GeohashKit)
